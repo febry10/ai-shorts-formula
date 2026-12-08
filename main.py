@@ -13,11 +13,11 @@ one Short to the next in a series.
 TEXT = (
     "0-2s: 06:00 alarm 'AI farmed overnight, then broke.' "
     "Loop: what broke "
-    "CAPS: word-by-word bold-white low-3rd HL $/times. "
-    "3-10 02:00/03:30/05:00; 11-18 rehook fail; "
+    "CAPS: word-by-word ArialBlk white low-3rd HL $/times=proof. "
+    "3-10 2:00/3:30/5:00; 11-18 rehook fail; "
     "19-25 balance now; 26-30 Q2moro, loop→alarm "
-    "TOOLS: GPT+11Labs 1x+CapCut 9:16/30fps "
-    "NEXT: same locks, new fail/day"
+    "TOOLS: GPT+11Labs+CapCut 9:16/30fps "
+    "NEXT: same locks, new fail"
 )
 
 
